@@ -1,0 +1,7 @@
+requests
+pandas
+sqlalchemy
+mysql-connector-python
+boto3
+python-dotenv
+schedule
